@@ -1,0 +1,25 @@
+{
+  "name": "PUSHXXXX",
+  "symbol": "PUSHXXXX",
+  "type": "BEP20",
+  "decimals": 18,
+  "description": "PUSHXXXX is the base token for the PUSH ecosystem on BNB Chain.",
+  "website": "https://your-org.github.io/pushxxxx-site",
+  "explorer": "https://bscscan.com/token/0xcC4B377BBA35df0d48AeAAcd445518285f6F7A8E",
+  "status": "active",
+  "id": "0xcC4B377BBA35df0d48AeAAcd445518285f6F7A8E",
+  "links": [
+    {
+      "name": "twitter",
+      "url": "https://twitter.com/yourproject"
+    },
+    {
+      "name": "telegram",
+      "url": "https://t.me/yourproject"
+    },
+    {
+      "name": "github",
+      "url": "https://github.com/your-org/pushxxxx-site"
+    }
+  ]
+}
